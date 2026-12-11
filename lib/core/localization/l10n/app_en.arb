@@ -1,0 +1,86 @@
+{
+  "@@locale": "en",
+  "appTitle": "Book Explorer",
+  "searchHint": "Search by title or author",
+  "searchAction": "Search",
+  "clearSearch": "Clear search",
+  "introTitle": "Find your next read",
+  "introMessage": "Search the Open Library catalogue by book title or author. Every result opens with its cover, publication year and description.",
+  "resultsCount": "{count, plural, =0{No results} =1{1 result} other{{count} results}}",
+  "@resultsCount": {
+    "description": "Number of matches for the current search",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noResultsTitle": "No books found",
+  "noResultsMessage": "Try a different title, or search by the author's name.",
+  "errorTitle": "Something went wrong",
+  "errorNetwork": "You appear to be offline. Check your connection and try again.",
+  "errorTimeout": "The server took too long to answer. Please try again.",
+  "errorServer": "The catalogue is having trouble right now. Please try again.",
+  "errorNotFound": "That book could not be found.",
+  "errorInvalidQuery": "Type at least two characters to search.",
+  "errorCache": "The saved results could not be read.",
+  "errorParse": "The catalogue sent something that could not be read.",
+  "errorUnexpected": "Something unexpected happened. Please try again.",
+  "retry": "Try again",
+  "offlineNotice": "Showing saved results. You are offline.",
+  "aboutBook": "About this book",
+  "noDescription": "No description is available for this book yet.",
+  "subjects": "Subjects",
+  "firstPublished": "First published in {year}",
+  "@firstPublished": {
+    "description": "Publication year of the first edition",
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "editionsCount": "{count, plural, =0{No editions listed} =1{1 edition} other{{count} editions}}",
+  "@editionsCount": {
+    "description": "How many editions of the work exist",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ratingValue": "{rating} out of 5",
+  "@ratingValue": {
+    "description": "Average reader rating out of five",
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      }
+    }
+  },
+  "ratingsCount": "{count, plural, =0{No ratings yet} =1{1 rating} other{{count} ratings}}",
+  "@ratingsCount": {
+    "description": "How many readers rated the book",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "byAuthor": "by {authors}",
+  "@byAuthor": {
+    "description": "Author line on a result row",
+    "placeholders": {
+      "authors": {
+        "type": "String"
+      }
+    }
+  },
+  "unknownAuthor": "Author unknown",
+  "loadMoreError": "Could not load more results.",
+  "language": "Language",
+  "chooseLanguage": "Choose language",
+  "languageEnglish": "English",
+  "languageArabic": "Arabic",
+  "cancel": "Cancel"
+}
